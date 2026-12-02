@@ -51,4 +51,4 @@ See the docs site for the full configuration schema and per-command flags.
 
 ## License
 
-MIT
+[MIT](LICENSE) © Infinity Simulations LLC
