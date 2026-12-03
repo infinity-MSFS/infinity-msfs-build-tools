@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use crate::cache::{cache_base, current_version, write_current_version};
 use anyhow::{Context, Result, bail};
 use cab::Cabinet;

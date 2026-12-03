@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use clap::{Args, Parser, Subcommand};
 
 #[derive(Debug, Parser)]

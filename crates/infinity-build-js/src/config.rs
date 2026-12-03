@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use infinity_build_core::{BuildError, BuildResult};
 use serde::{Deserialize, Serialize};
 use std::path::{Path, PathBuf};

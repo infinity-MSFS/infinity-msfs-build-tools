@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use crate::{cli::PackageArgs, config::InfinityMsfsToml, runner::CliRunner, util};
 use anyhow::{Result, bail};
 use console::style;

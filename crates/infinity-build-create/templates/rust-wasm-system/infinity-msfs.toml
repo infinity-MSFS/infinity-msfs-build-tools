@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Infinity Simulations LLC.
+# SPDX-License-Identifier: MIT
+
 [rust]
 default_target = "wasm32-wasip1"
 output_dir = "build/msfs"

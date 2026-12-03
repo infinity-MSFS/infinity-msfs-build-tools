@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use crate::config::{Instrument, ModuleAlias, PackageSpec, SimulatorPackage};
 use crate::package::{self, EmittedPackage};
 use infinity_build_core::{

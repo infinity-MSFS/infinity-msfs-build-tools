@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use crate::{
     cargo_meta,
     config::{ArtifactKind, CopyRule, RustConfig, RustPackage},

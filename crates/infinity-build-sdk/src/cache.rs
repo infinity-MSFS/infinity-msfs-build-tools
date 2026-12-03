@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use std::{fs, path::PathBuf};
 
 const CURRENT_FILE: &str = "current.txt";

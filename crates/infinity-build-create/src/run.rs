@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use crate::{
     manifest::{PromptSpec, TemplateManifest},
     render::{apply_tokens, apply_tokens_path, render_expr, validate},

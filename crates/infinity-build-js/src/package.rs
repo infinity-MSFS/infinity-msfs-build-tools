@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use crate::config::{Instrument, PackageSpec, SimulatorPackage};
 use crate::templates::{
     DEFAULT_HTML_TEMPLATE, DEFAULT_JS_HARNESS_TEMPLATE, TemplateContext, load_template, render,

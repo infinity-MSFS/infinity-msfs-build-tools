@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 //! `fspackagetool.exe` wrapper. Windows-only, requires MSFS 2024
 //! installed locally — the package tool drives a partial sim instance
 //! to do the actual asset compilation.

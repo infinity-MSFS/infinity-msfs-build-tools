@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Infinity Simulations LLC.
+# SPDX-License-Identifier: MIT
+
 [[rust.packages]]
 cargo_package = "replace-me"
 cargo_bin = "replace-me"

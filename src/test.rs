@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use crate::{build, cli::TestArgs, util};
 use anyhow::{Context, Result, bail};
 use console::style;

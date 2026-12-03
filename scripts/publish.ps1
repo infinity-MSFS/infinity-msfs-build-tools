@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Infinity Simulations LLC.
+# SPDX-License-Identifier: MIT
+
 # Publish all workspace crates + the root binary to crates.io in
 # dependency order. Run from anywhere; resolves to the repo root via
 # this script's own location.

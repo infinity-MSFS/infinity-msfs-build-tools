@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Infinity Simulations LLC.
+// SPDX-License-Identifier: MIT
+
 use anyhow::Result;
 use console::style;
 use infinity_build_sdk::{cache_base, current_version};

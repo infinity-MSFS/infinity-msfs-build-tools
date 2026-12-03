@@ -1,3 +1,8 @@
+/*
+ * Copyright (c) 2026 Infinity Simulations LLC.
+ * SPDX-License-Identifier: MIT
+ */
+
 const reactMount = document.getElementById("MSFS_REACT_MOUNT") as HTMLElement;
 
 export const getRenderTarget = () => reactMount;
